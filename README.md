@@ -25,7 +25,7 @@ Ultimate bills are almost always exactly `$70`. Surf bills start at `$20` and ha
 
 Ultimate earns more per customer, and more predictably. That makes it the plan to look at first for the advertising budget, but revenue per customer is only one input. The data has nothing on what it costs to win a customer for each plan, how many people an ad converts, how long customers stay or what each plan costs to serve.
 
-The same care applies to upgrade offers. Billing every Surf customer's usage on Ultimate's terms shows that 87 of the 333 Surf users would pay less on Ultimate (`$78.63` a month instead of `$113.61`). They are the ones most likely to accept an upgrade, and each would bring in about `$35` a month less than today. The other 246 would pay more and have little reason to switch.
+The same care applies to upgrade offers. Billing every Surf customer's subscribed months on Ultimate's terms, with the same usage, shows that 85 of the 332 Surf users would have paid less on Ultimate (`$78.73` a month instead of `$113.60`), about `$35` a month less each. The other 247 would have paid more. That says who would save money, not who would switch: the data has no record of offers, plan changes or how customers respond to price.
 
 ## Approach
 
@@ -41,7 +41,7 @@ The last section before the conclusion: a count of subscribed months without rec
 
 ## Limits
 
-- **Months without activity aren't billed here.** Revenue is calculated only for months with a call, text or data session. 1,057 of the 3,313 subscribed user-months have none, and the data doesn't say whether the monthly fee was charged for them. If it was, the averages would be `$48.24` for Surf and `$71.54` for Ultimate, so the gap would be wider.
+- **Months without activity aren't billed here.** Revenue is calculated only for months with a call, text or data session. 1,057 of the 3,313 subscribed user-months have none, and the data doesn't say whether the monthly fee was charged for them. If it was, the averages per subscribed month would be `$48.07` for Surf and `$71.56` for Ultimate, so the gap would be wider.
 - Monthly observations of the same customer aren't independent, which is why the per-user tests are there.
 - 500 users from one year, with a user base that grows through the year (6 user-months in January, 469 in December).
 - About 2% of activity is dated after the customer's churn date. It was kept, and removing it changes no conclusion.
