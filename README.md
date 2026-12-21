@@ -25,7 +25,14 @@ Ultimate bills are almost always exactly `$70`. Surf bills start at `$20` and ha
 
 Ultimate earns more per customer, and more predictably. That makes it the plan to look at first for the advertising budget, but revenue per customer is only one input. The data has nothing on what it costs to win a customer for each plan, how many people an ad converts, how long customers stay or what each plan costs to serve.
 
-The same care applies to upgrade offers. Billing every Surf customer's subscribed months on Ultimate's terms, with the same usage, shows that 85 of the 332 Surf users would have paid less on Ultimate (`$78.73` a month instead of `$113.60`), about `$35` a month less each. The other 247 would have paid more. That says who would save money, not who would switch: the data has no record of offers, plan changes or how customers respond to price.
+The same care applies to upgrade offers. Billing Surf customers' usage again on Ultimate's terms shows who would have paid less there. The answer depends on the months without recorded activity:
+
+| Months counted | Surf users | Would have paid less on Ultimate | Their average bill, Surf to Ultimate |
+|---|---|---|---|
+| Subscribed months with recorded activity | 332 | 85 (26%) | `$113.60` to `$78.73` |
+| Every subscribed month, months without activity billed the plan's fee | 339 | 51 (15%) | `$108.15` to `$76.71` |
+
+The second row rests on an assumption the data can't confirm: that a month without activity costs `$20` on Surf and `$70` on Ultimate. Under it, 34 of the 85 no longer come out ahead. Either way this says who would have saved money, not who would switch: the data has no record of offers, plan changes or how customers respond to price.
 
 ## Approach
 
@@ -37,7 +44,7 @@ The same care applies to upgrade offers. Billing every Surf customer's subscribe
 
 ## What was added after the course project
 
-The last section before the conclusion: a count of subscribed months without recorded activity, and the upgrade calculation above. The recommendation was reworded to say what the data can't support. Everything else is the project as submitted.
+The last section before the conclusion: a count of subscribed months without recorded activity, and the two upgrade comparisons above. The recommendation was reworded to say what the data can't support. Everything else is the project as submitted. The charts use one common style, set in a cell after the imports. The numbers they show are unchanged. The four charts by month now have month names and their legend above the bars.
 
 ## Limits
 
